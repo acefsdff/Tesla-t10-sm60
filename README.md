@@ -27,9 +27,6 @@ Windows下解锁Tesla t10sm60
 - 主板支持 UEFI 启动，**Secure Boot 必须关闭**（EFI 应用未签名）。
 - 驱动实测 `621.14`（Windows 11）。其他版本未验证。
 
-已在 Gigabyte B660M AORUS ELITE DDR4 + i7-14790F 上验证通过。**其他主板 / CPU 未测试**——本包不保证在别的硬件上一定能跑通。
-
-Windows 设备管理器里这张卡会显示成 `NVIDIA Tesla T4`，这是驱动的通用命名，实际是 T10。
 
 ## 文件清单
 
